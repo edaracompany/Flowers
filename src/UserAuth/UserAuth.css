@@ -1,0 +1,375 @@
+:root {
+  --primary-red: #e63946;
+  --light-red: #ffccd5;
+  --soft-red: #ffb3c1;
+  --dark-red: #c81d25;
+  --pure-white: #ffffff;
+  --off-white: #fff5f7;
+  --light-pink: #fff0f3;
+  --text-dark: #2d2d2d;
+  --text-light: #666;
+  --transition: all 0.3s ease;
+  --shadow: 0 4px 12px rgba(230, 57, 70, 0.15);
+  --radius: 12px;
+}
+
+.user-auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, var(--light-pink) 0%, var(--soft-red) 100%);
+  position: relative;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+}
+
+.auth-shape {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(230, 57, 70, 0.1);
+}
+
+.auth-shape-1 {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  right: -100px;
+}
+
+.auth-shape-2 {
+  width: 200px;
+  height: 200px;
+  bottom: -50px;
+  left: -50px;
+  background: rgba(230, 57, 70, 0.15);
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  z-index: 1;
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--light-red);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: var(--primary-red);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.auth-logo .logo-icon {
+  font-size: 28px;
+}
+
+.auth-header h2 {
+  color: var(--primary-red);
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.auth-header p {
+  color: var(--text-light);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+  font-weight: 500;
+  text-align: right;
+}
+
+.input-with-icon {
+  position: relative;
+}
+
+.input-with-icon .input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--primary-red);
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding: 15px 15px 15px 45px;
+  border: 1px solid #ddd;
+  border-radius: var(--radius);
+  font-size: 16px;
+  transition: var(--transition);
+  text-align: right;
+  background: var(--off-white);
+}
+
+.input-with-icon input:focus {
+  border-color: var(--primary-red);
+  box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.2);
+  outline: none;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--primary-red);
+  cursor: pointer;
+}
+
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: var(--text-light);
+}
+
+.remember-me input {
+  margin-left: 8px;
+}
+
+.forgot-password {
+  color: var(--primary-red);
+  text-decoration: none;
+  font-size: 14px;
+  transition: var(--transition);
+}
+
+.forgot-password:hover {
+  color: var(--dark-red);
+  text-decoration: underline;
+}
+
+.auth-submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: var(--primary-red);
+  color: var(--pure-white);
+  border: none;
+  border-radius: var(--radius);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-bottom: 20px;
+}
+
+.auth-submit-btn:hover:not(:disabled) {
+  background: var(--dark-red);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(230, 57, 70, 0.4);
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--primary-red) 50%, transparent 100%);
+}
+
+.auth-divider span {
+  padding: 0 15px;
+  color: var(--primary-red);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.social-auth {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--primary-red);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--primary-red);
+  font-size: 15px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.social-btn:hover {
+  background: rgba(230, 57, 70, 0.1);
+  transform: translateY(-1px);
+}
+
+.google-btn:hover {
+  border-color: #DB4437;
+  color: #DB4437;
+}
+
+.facebook-btn:hover {
+  border-color: #4267B2;
+  color: #4267B2;
+}
+
+.auth-switch {
+  text-align: center;
+}
+
+.auth-switch p {
+  color: var(--text-light);
+}
+
+.auth-switch span {
+  color: var(--primary-red);
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 5px;
+  transition: var(--transition);
+}
+
+.auth-switch span:hover {
+  color: var(--dark-red);
+  text-decoration: underline;
+}
+
+/* تنسيقات الإشعارات */
+.Toastify__toast-container {
+  z-index: 9999;
+}
+
+.Toastify__toast--success {
+  background: var(--primary-red);
+  color: var(--pure-white);
+}
+
+.Toastify__toast--error {
+  background: linear-gradient(45deg, #f44336, #ef5350);
+  color: white;
+}
+
+.Toastify__toast--info {
+  background: linear-gradient(45deg, #2196f3, #42a5f5);
+  color: white;
+}
+
+/* تنسيقات حالة التحميل */
+.auth-submit-btn.loading {
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+.auth-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.social-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* تلميح كلمة المرور */
+.password-hint {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--text-light);
+  margin-top: 5px;
+}
+
+/* تأثيرات للعناصر المعطلة */
+input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+/* تحسينات للاستجابة */
+@media (max-width: 576px) {
+  .auth-card {
+    padding: 20px;
+  }
+  
+  .auth-header h2 {
+    font-size: 24px;
+  }
+  
+  .auth-header p {
+    font-size: 14px;
+  }
+  
+  .input-with-icon input {
+    padding: 12px 12px 12px 40px;
+    font-size: 14px;
+  }
+  
+  .input-icon {
+    font-size: 14px;
+  }
+  
+  .auth-submit-btn {
+    padding: 12px;
+    font-size: 15px;
+  }
+  
+  .remember-forgot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .social-btn span {
+    display: none;
+  }
+  
+  .social-btn {
+    justify-content: center;
+  }
+}

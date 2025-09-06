@@ -1,0 +1,326 @@
+.flower-footer {
+  background: linear-gradient(135deg, #0c0c14 0%, #1a1a2e 100%);
+  color: white;
+  padding: 70px 0 25px;
+  font-family: 'Cairo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+  border-top: 3px solid #e63946;
+}
+
+.flower-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(circle at 20% 30%, rgba(230, 57, 70, 0.1) 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(255, 182, 193, 0.05) 0%, transparent 40%);
+  z-index: 1;
+}
+
+.flower-footer-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.flower-footer-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.flower-footer-about {
+  padding-right: 20px;
+}
+
+.flower-logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.flower-logo h3 {
+  font-size: 24px;
+  font-weight: 800;
+  margin: 0;
+  background: linear-gradient(135deg, #e63946 0%, #ff6b81 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.leaf-icon {
+  font-size: 28px;
+  color: #e63946;
+  margin-left: 12px;
+  filter: drop-shadow(0 0 8px rgba(230, 57, 70, 0.5));
+}
+
+.flower-footer-about p {
+  color: #c0c0c0;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.flower-social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.flower-social-link {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: rgba(230, 57, 70, 0.1);
+  border: 1px solid rgba(230, 57, 70, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e63946;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.flower-social-link:hover {
+  background: #e63946;
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(230, 57, 70, 0.4);
+}
+
+.flower-footer-links h3,
+.flower-footer-categories h3,
+.flower-footer-branches h3 {
+  font-size: 20px;
+  margin-bottom: 25px;
+  color: white;
+  position: relative;
+  padding-bottom: 12px;
+  font-weight: 700;
+}
+
+.flower-footer-links h3::after,
+.flower-footer-categories h3::after,
+.flower-footer-branches h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 50px;
+  height: 3px;
+  left: 0%;
+  background: linear-gradient(135deg, #e63946 0%, #ff6b81 100%);
+  border-radius: 2px;
+}
+
+.flower-footer-links ul,
+.flower-footer-categories ul {
+  list-style: none;
+  padding: 0;
+}
+
+.flower-footer-links li,
+.flower-footer-categories li {
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.flower-footer-links li:hover,
+.flower-footer-categories li:hover {
+  transform: translateX(-5px);
+}
+
+.flower-footer-links a,
+.flower-footer-categories a {
+  color: #c0c0c0;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+}
+
+.flower-footer-links a:hover,
+.flower-footer-categories a:hover {
+  color: #e63946;
+}
+
+.flower-link-icon {
+  margin-left: 10px;
+  color: #e63946;
+  transition: transform 0.3s ease;
+}
+
+.flower-footer-links a:hover .flower-link-icon,
+.flower-footer-categories a:hover .flower-link-icon {
+  transform: translateX(-5px);
+}
+
+.flower-branches-list {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.flower-branches-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.flower-branches-list::-webkit-scrollbar-thumb {
+  background: #e63946;
+  border-radius: 10px;
+}
+
+.flower-branch-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 18px;
+  padding: 12px;
+  background: rgba(26, 26, 46, 0.5);
+  border-radius: 8px;
+  border: 1px solid rgba(230, 57, 70, 0.1);
+  transition: all 0.3s ease;
+}
+
+.flower-branch-item:hover {
+  background: rgba(26, 26, 46, 0.8);
+  border-color: rgba(230, 57, 70, 0.3);
+  transform: translateX(-5px);
+}
+
+.branch-icon {
+  color: #e63946;
+  margin-left: 12px;
+  margin-top: 3px;
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.flower-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(230, 57, 70, 0.3) 50%, transparent 100%);
+  margin: 30px 0;
+}
+
+.flower-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.flower-footer-bottom p {
+  color: #c0c0c0;
+  margin: 0;
+}
+
+.flower-contact-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c0c0c0;
+  transition: color 0.3s ease;
+}
+
+.contact-item:hover {
+  color: #e63946;
+}
+
+.contact-icon {
+  color: #e63946;
+  font-size: 14px;
+}
+
+/* تأثيرات إضافية للفخامة */
+.flower-footer::after {
+  content: "✿";
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+  font-size: 200px;
+  color: rgba(230, 57, 70, 0.05);
+  transform: rotate(15deg);
+  z-index: 0;
+}
+
+/* التصميم المتجاوب للجوال */
+@media (max-width: 1024px) {
+  .flower-footer-top {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .flower-footer {
+    padding: 50px 0 20px;
+  }
+  
+  .flower-footer-top {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .flower-footer-about {
+    padding-right: 0;
+  }
+  
+  .flower-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  
+  .flower-contact-info {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .flower-footer-container {
+    padding: 0 15px;
+  }
+  
+  .flower-logo h3 {
+    font-size: 20px;
+  }
+  
+  .flower-footer-links h3,
+  .flower-footer-categories h3,
+  .flower-footer-branches h3 {
+    font-size: 18px;
+  }
+  
+  .flower-branch-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .branch-icon {
+    margin-bottom: 8px;
+    margin-left: 0;
+  }
+  
+  .flower-footer::after {
+    font-size: 150px;
+    bottom: -20px;
+    right: -20px;
+  }
+}
